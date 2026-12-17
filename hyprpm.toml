@@ -1,0 +1,9 @@
+[repository]
+name = "hyprshadow"
+authors = ["ERDQ (written with AI)"]
+description = "Layered smooth window shadows for Hyprland"
+
+[hyprshadow]
+description = "Layered smooth window shadows"
+output = "hyprshadow.so"
+build = ["make"]
